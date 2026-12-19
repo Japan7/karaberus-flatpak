@@ -22,7 +22,7 @@ jobs:
 
     steps:
     - name: Checkout
-      uses: actions/checkout@v7
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       #    - name: Setup GPG
       #      id: gpg
@@ -33,14 +33,14 @@ jobs:
 
     - name: Build
       id: flatpak
-      uses: andyholmes/flatter@main
+      uses: andyholmes/flatter@ba9d3856bb0e59b43ba4684fe72128003f1b7706 # main
       with:
         files: moe.japan7.karaberus.yml
         #        gpg-sign: ${{ steps.gpg.outputs.fingerprint }}
         cache-key: flatpak-builder-${{ github.sha }}
 
     - name: Deploy Repository
-      uses: JamesIves/github-pages-deploy-action@releases/v4
+      uses: JamesIves/github-pages-deploy-action@fa24774553152dd7873cd16ebd8d959b010c5445 # releases/v4
       if: github.ref == 'refs/heads/master'
       with:
         folder: ${{ steps.flatpak.outputs.repository }}
