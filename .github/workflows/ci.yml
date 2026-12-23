@@ -8,7 +8,7 @@ name: CI
 jobs:
   flatter:
     name: "Flatter"
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     container:
       image: ghcr.io/andyholmes/flatter/gnome:49
       options: --privileged
