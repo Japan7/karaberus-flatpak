@@ -33,7 +33,7 @@ jobs:
 
     - name: Build
       id: flatpak
-      uses: andyholmes/flatter@ba9d3856bb0e59b43ba4684fe72128003f1b7706 # main
+      uses: andyholmes/flatter@7c249604246889e33190956936a512955dfce685 # main
       with:
         files: moe.japan7.karaberus.yml
         #        gpg-sign: ${{ steps.gpg.outputs.fingerprint }}
